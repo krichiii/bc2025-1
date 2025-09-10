@@ -1,1 +1,1 @@
-# bc2025-1
+console.log("Hello, krichiii")
